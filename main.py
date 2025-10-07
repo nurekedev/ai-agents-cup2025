@@ -408,6 +408,7 @@ if __name__ == "__main__":
         obs, _, done, _, _ = env.step(action)
         env.render()
 
+
         if done:
             obs, _ = env.reset()
             pygame.time.delay(1000)
